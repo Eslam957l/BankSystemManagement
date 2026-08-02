@@ -1,0 +1,8 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="../Project (3)/Project (3)/Project (3).vcxproj" Id="eb2cc3ae-f61d-408f-8829-e6efc3b8a7ad" />
+  <Project Path="OOP Course 1/OOP Course 1.vcxproj" Id="745032a4-0e3e-45a8-b780-db21c0d4efd4" />
+</Solution>
